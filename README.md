@@ -2,8 +2,8 @@
 
 A philosopher who enjoys to write some code as a hobby.
 
-- 🎓 Bachelor of Science in Earth and Envinronmental Sciences (BS) & Science in Computer Science and Engineering (BE) at Seoul National Univ, South Korea.
-- ✨ Interested in Fediverse, Journaling and Extentialism (I know it sounds wierd 😂)
+- 🎓 Bachelor of Science in Earth and Environmental Sciences (BS) & Science in Computer Science and Engineering (BE) at Seoul National Univ, South Korea.
+- ✨ Widely Interested in Natural Science and Networking, Philosophies. Even Fediverse, Journaling and Extentialism (I know it sounds wierd 😂)
 
 ## 📦 Just Moved!
 
